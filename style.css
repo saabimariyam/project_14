@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 150px auto;
+    width: 850px;
+}
+
+.main {
+    background-color: azure;
+    color: black;
+    border-radius: 10px;
+    width: 30%;
+    height: 50vh;
+    box-shadow: 0 4px 4px 0 rgb(0, 0, 0, 0.2), 0 4px 18px 0 rgb(0, 0, 0, 0.19);
+}
+
+#title {
+    text-align: center;
+    font-weight: bold;
+}
+
+.labels {
+    padding: 10px 20px;
+    font-size: medium;
+}
+
+.input-group {
+    margin-top: 20px;
+}
+
+.input {
+    outline: none;
+    border: none;
+    background-color: beige;
+    padding: 6px 10px;
+    border-radius: 10pх;
+    width: 200px;
+    margin: 10px 20px;
+    box-shadow: 0 4px 4px 0 rgb(0, 0, 0, 0.2), 0 4px 18px 0 rgb(0, 0, 0, 0.19);
+}
+
+.input:hover {
+    border-bottom: 2px solid rgb(203, 13, 83);
+    transition: ease-out;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: darkturquoise;
+    width: 85%;
+    padding: 6px 10px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 4px 0 rgb(0, 0, 0, 0.2), 0 4px 18px 0 rgb(0, 0, 0, 0.19);
+}
+
+.btnSubmit {
+    background: none;
+    border: none;
+    color: floralwhite;
+    padding: 4px;
+}
+
+.btn:hover, a:hover, .btnSubmit:hover {
+    background-color: rgb(12, 108, 119);
+    color: mediumspringgreen;
+}
+
+a {
+    font-size: larger;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    color: ghostwhite;
+}
